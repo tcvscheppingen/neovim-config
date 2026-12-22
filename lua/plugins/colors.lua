@@ -3,9 +3,9 @@ local function enable_transparency()
 end
 return {
     {
-	"ellisonleao/gruvbox.nvim",
+	'shaunsingh/nord.nvim',
 	config = function()
-	    vim.cmd.colorscheme "gruvbox"
+	    vim.cmd.colorscheme "nord"
 	    enable_transparency()
 	end
     },
@@ -15,7 +15,7 @@ return {
 	    "nvim-tree/nvim-web-devicons",
 	},
 	opts = {
-	    theme = "gruvbox",
+	    theme = "nord",
 	}
     },
 }
