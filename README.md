@@ -1,5 +1,7 @@
 # Neovim Config
 
+![NeoVim Screenshot](screenshot.png)
+
 ## Plugins used:
 - [Nord Color Theme](https://github.com/shaunsingh/nord.nvim)
 - [Harpoon](https://github.com/ThePrimeagen/harpoon)
